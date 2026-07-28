@@ -1,3 +1,4 @@
 <resources>
     <string name="app_name">Kotlin_android</string>
+    <string name="hola_mundo">Hello world!</string>
 </resources>
