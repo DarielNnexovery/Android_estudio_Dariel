@@ -9,6 +9,7 @@
     >
 
     <TextView
+        android:id="@+id/texto"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="@string/hola_mundo"
@@ -22,15 +23,26 @@
         />
 
     <EditText
+        android:id="@+id/nombreusuario"
         android:layout_width="215dp"
         android:layout_height="80dp"
         android:hint="Nombre de usuario"
         android:text="Correo"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.131"
+        app:layout_constraintHorizontal_bias="0.193"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintVertical_bias="0.206" />
+        app:layout_constraintVertical_bias="0.238" />
+
+    <Button
+        android:id="@+id/boton"
+        android:layout_width="114dp"
+        android:layout_height="48dp"
+        android:text="Enviar"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>
