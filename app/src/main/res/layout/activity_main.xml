@@ -23,7 +23,7 @@
         />
 
     <EditText
-        android:id="@+id/nombre_usuario"
+        android:id="@+id/nombre"
         android:layout_width="215dp"
         android:layout_height="80dp"
         android:hint="Nombre de usuario"

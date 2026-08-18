@@ -16,5 +16,6 @@ class MySecondActivity : AppCompatActivity() {
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom)
             insets
         }
+        val nombre: String = intent.getStringExtra("nombre_usuario")
     }
 }
