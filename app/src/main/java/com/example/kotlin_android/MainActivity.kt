@@ -26,7 +26,9 @@ class MainActivity : AppCompatActivity() {
 
         boton.setOnClickListener {
             val intent = Intent(this, MySecondActivity::class.java)
+            intent.putExtra("nombre usuario", "nombre_usuario")
             startActivity(intent)
+
         }
     }
 
